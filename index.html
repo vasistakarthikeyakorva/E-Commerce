@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Commerce</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="logo">E-Commerce</div>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html?category=electronics">Electronics</a></li>
+        <li><a href="index.html?category=fashion">Fashion</a></li>
+        <li><a href="index.html?category=home furniture">Furniture</a></li>
+      </ul>
+
+      <div class="cart">
+        <a href="cart.html">
+          <i class="fas fa-shopping-cart"></i> Cart (<span id="cart-count"
+            >0</span
+          >)
+        </a>
+      </div>
+
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+
+    <!-- Banner -->
+    <section class="banner-section">
+      <img
+        src="./assets/HeroBanner.jpg"
+        alt="Shop Banner"
+        class="banner-image"
+      />
+      <div class="banner-text">
+        <h1>Welcome to Our Store</h1>
+        <p>Discover the latest trends at the best prices</p>
+        <a href="#" class="shop-now-btn">Shop Now</a>
+      </div>
+    </section>
+
+    <div id="cart-toast" class="cart-toast"></div>
+
+    <!-- Products Section -->
+    <section class="products"></section>
+
+    <script src="script.js"></script>
+    <script src="cart.js"></script>
+    <script
+      src="https://kit.fontawesome.com/183f4a10c3.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <h2>ShopLogo</h2>
+        <p>Your go-to store for amazing products at great prices!</p>
+      </div>
+
+      <div class="footer-section links">
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Electronics</a></li>
+          <li><a href="#">Fashion</a></li>
+          <li><a href="#">Furniture</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section contact">
+        <h2>Contact</h2>
+        <p>Email: support@shoplogo.com</p>
+        <p>Phone: +123 456 7890</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 ShopLogo | All rights reserved</p>
+    </div>
+  </footer>
+</html>
